@@ -10,31 +10,7 @@ Bot & 2-Player Modes: Play against an adaptive bot or enter custom names for Pla
 15-Second Turn Timer: Optional per-turn countdown with progress bar and automatic fallback move on timeout.
 Dark & Light Mode: Toggle between dark and light surfaces with a subtle dot-grid backdrop.
 Undo, Rematch & Celebration Screen: Step back moves with Undo, view a dedicated winner modal on round completion, and track scores per matchup.
-Project Structure
 
-tictactoe-infinity/
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── BoardTile.jsx
-│   │   ├── GameBoard.jsx
-│   │   ├── GameScreen.jsx
-│   │   ├── StartScreen.jsx
-│   │   └── WinnerModal.jsx
-│   ├── context/
-│   │   └── GameContext.jsx
-│   ├── hooks/
-│   │   └── useAudio.js
-│   ├── logic/
-│   │   ├── aiBot.js
-│   │   ├── gameRules.js
-│   │   └── infinityMode.js
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-└── vite.config.js
 
 Getting Started
 Install dependencies:
